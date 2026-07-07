@@ -3,9 +3,9 @@
 This setup installs HHVM and enables execution of Hack language code in a controlled environment.
 > **Compatibility Notice** <br>
 > HHVM currently supports only specific Ubuntu LTS versions. Ensure your environment uses one of the following:
-
-* Ubuntu 22.04 (Jammy)
-* Ubuntu 20.04 (Focal)
+>
+> * Ubuntu 22.04 (Jammy)
+> * Ubuntu 20.04 (Focal)
 
 The ubuntu-latest runner (currently 24.04) is **not supported** and will lead to installation or runtime issues.
 
